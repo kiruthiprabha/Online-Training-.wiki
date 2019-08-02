@@ -69,5 +69,5 @@ To create a workflow
 2.	And then add those tasks to the workflow.
 
 Conclusion
-TL tools have been invented to meet the necessities of the modern day businesses that are becoming increasingly data-driven and customer-centric in its nature and approach. Contextually, every business wants to retrieve useful insights from the data collected in order to customize their business policies and strategies. Future is promising and gleaming for Informatica professionals. The world of bigdata is expanding and consequently there is no dearth of job opportunities for Informatica aspirants and working professionals.So learning Informatica Course is very essential and surely it’s worth learning.
+TL tools have been invented to meet the necessities of the modern day businesses that are becoming increasingly data-driven and customer-centric in its nature and approach. Contextually, every business wants to retrieve useful insights from the data collected in order to customize their business policies and strategies. Future is promising and gleaming for Informatica professionals. The world of bigdata is expanding and consequently there is no dearth of job opportunities for Informatica aspirants and working professionals.So learning [Informatica Online Course](https://www.gangboard.com/etl-training/informatica-training) is very essential and surely it’s worth learning.
 
